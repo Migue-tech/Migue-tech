@@ -1,4 +1,4 @@
-# Hola, soy Miguel Angel 👋
+# Hola, soy Miguel Angel 
 
 Estudiante de **Ingeniería Electrónica** en la Universidad del Quindío (Uniquindío, Colombia). Me interesan los sistemas embebidos, la instrumentación y el control automático: construir circuitos, programarlos y comprobar en un montaje real que funcionan.
 
